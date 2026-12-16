@@ -1,0 +1,10 @@
+{
+"name": "A minha música",
+"short_name": "Música",
+"start_url": "./index.html",
+"scope": "./",
+"display": "standalone",
+"background_color": "#ffffff",
+"theme_color": "#f2f2f7",
+"icons": [{ "src": "icon-180.png", "sizes": "180x180", "type": "image/png" }]
+}
