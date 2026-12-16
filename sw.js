@@ -1,4 +1,4 @@
-const CACHE = 'musica-v1';
+const CACHE = 'musica-v2';
 const SHELL = ['./', 'index.html', 'manifest.json', 'icon-180.png'];
 
 self.addEventListener('install', (e) => {
@@ -31,4 +31,3 @@ return res;
 .catch(() => caches.match(req).then((r) => r || caches.match('index.html')))
 );
 });
-
